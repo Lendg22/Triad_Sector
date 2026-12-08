@@ -1159,7 +1159,6 @@
         - !type:ReagentThreshold
           min: 30
         amount: 15000
-       
 
 - type: reagent
   id: Lacerinol
