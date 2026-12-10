@@ -56,8 +56,8 @@
     layerMap: "airAlarmBase"
     alarmStates:
       Normal: alarm0
-      Warning: alarm2
-      Danger: alarm1
+      Warning: alarm1 # Triad : Why were Warning and Danger reversed? Flipped them to properly use the right sprites.
+      Danger: alarm2
     setOnDepowered:
       airAlarmBase: alarmp
   - type: Tag
