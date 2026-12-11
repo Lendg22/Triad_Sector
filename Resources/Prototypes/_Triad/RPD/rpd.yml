@@ -321,7 +321,6 @@
   mode: ConstructObject
   prototype: GasFilterInline
   constructionRecipe: GasFilterInline
-  mirrorPrototype: GasFilterInlineFlipped
   cost: 1
   delay: 0
   rotation: User
