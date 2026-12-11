@@ -509,6 +509,7 @@
     - SignalValve
     - CanisterPort
     - FilterGas
+    - GasFilterInline # Triad
     - Alarm
     - Sensor
     - SensorPipe
